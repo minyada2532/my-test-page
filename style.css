@@ -1,0 +1,305 @@
+/* ----------////////////// Basic //////////////--------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.5;
+    color: #4d4b4b;
+    font-family: 'Poppins';
+}
+
+/* --------///////////// Header /////////////-------- */
+header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 15rem;
+    z-index: 999;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    align-items: flex-start;
+    padding: 3rem 2rem 5rem;
+    flex-wrap: wrap;
+}
+
+#logo {
+    height: auto;
+    max-width: 12.5rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* -------- Navigations -------- */
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1.25rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin: 0 1rem;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d062af;
+}
+
+#contact {
+  scroll-margin-top: 15rem; /* height of your fixed header */
+}
+
+#location {
+    scroll-margin-top: 15rem;
+}
+
+/* -------- Hamburger Menu ------- */
+.hamburger {
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 999; /* so it's above nav */
+}
+
+/* --------- Search Box ---------- */
+.search-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 1rem;
+    margin: 1rem;
+    left: 50%;
+    transform: translate(-50%);
+    max-width: 1000px;
+    width: 90%;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 0.5rem 2.5rem 0.5rem 1rem; /* space for icon */
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.search-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.search-btn img {
+    width: 20px;    /* adjust size */
+    height: 20px;
+    display: block;
+}
+
+/* ------- ///////////Marketing Slide ///////// -------- */
+.marketing-slide img {
+    width: 100%;
+    margin-bottom: 2rem;
+}
+
+.collection img {
+    width: 100%;
+}
+
+/* -------////////////// main /////////////--------- */
+main {
+    padding-top: 2rem;
+    width: 100%;
+
+}
+
+section {
+    padding: 3.75rem 1.25rem;
+    width: 80%;           /* take 80% of the screen */
+    max-width: 1200px;    /* optional: keep it from being too wide on large screens */
+    margin: 0 auto;       /* centers it horizontally */
+}
+
+section:nth-child(even) {
+    background-color: #f0f0f0;
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom:  1.25rem;
+    color: #dd0c9f;
+}
+
+section p {
+    max-width: 80%;
+    margin: 0 auto 1.25rem;
+    font-size: 1rem;
+}
+
+#contact {
+  scroll-margin-top: 15rem; /* height of your fixed header */
+}
+
+/* --- Map --- */
+.map {
+    background-color: #fff;
+    padding: 0.8rem;
+    text-align: center;
+}
+
+.map-inner {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    height: 0;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.map-inner iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 80%;
+    height: 100%;
+    border: 0;
+    left: 50%;
+    transform: translate(-50%);
+}
+
+/* ----------///////////// Footer /////////////----------- */
+footer {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    color: #fff;
+    z-index: 999;
+    padding: 1.25rem 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between; /* left element left, right element right */
+    align-items: center;            /* vertically center if needed */
+    padding: 1rem 2rem;
+}
+
+footer p {
+    text-align: center;
+    margin: 0;
+}
+
+.footer-left p {
+    text-align: left;
+    margin-left: 1.25rem;
+}
+
+.footer-right p {
+    text-align: right;
+    margin-right: 1.25rem;
+}
+
+.footer-left #social-media {
+    display: flex;          /* horizontal layout */
+    gap: 1px;              /* spacing between icons */
+    margin-top: 0.5rem;     /* space below text */
+}
+
+.footer-left #social-media img {
+    width: 30px;            /* adjust to your preferred size */
+    height: 30px;
+    object-fit: contain;    /* keeps icon proportions */
+    margin-left: 1.25rem;
+}
+
+
+
+
+
+
+
+
+
+/* ----------////////// Media ////////////------------*/
+@media screen and (max-width: 768px) {
+    header {
+        flex-wrap: wrap; /* Let header stack on small screens */
+        position: sticky;
+        top: 0;
+        width: 100%;
+        z-index: 1000;
+        background-color: white;
+    }
+
+    .nav-container {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: white;
+        padding: 10px;
+        right: 0;
+    }
+
+    .nav-container.active {
+        display: flex;
+        right: 0;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    nav a {
+        margin: 10px 0;
+    }
+
+    .hamburger {
+        display: block;
+        margin-left: auto;
+        padding: 1rem;
+    }
+
+    main {
+        padding-top: 2rem;
+    }
+
+    .footer-left #social-media img {
+        width: 25px;
+        height: 25px;
+    }
+}
+
+
+
+/* ---------- Fonts ----------- */
+/* poppins-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/poppins-v23-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
